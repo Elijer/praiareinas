@@ -79,9 +79,9 @@ To read screenplay of:
 - Inception, too, since it resembles some of the operational elements of this story
 
 To watch:
-- La Jeté, because it does so much with so little
+- La Jetée, because it does so much with so little
 # Pilot Creation
-One of the most challenging part of even *just* a pilot is that filming takes place in another country that speaks a different language, and that the core crew can't live in indefinitely (right?). La Jeté shows how a lot can be done with just images.
+One of the most challenging part of even *just* a pilot is that filming takes place in another country that speaks a different language, and that the core crew can't live in indefinitely (right?). La Jetée shows how a lot can be done with just images.
 # Characters
 
 **The Surfer friends:**

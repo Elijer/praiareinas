@@ -3,6 +3,7 @@ created: 2026-06-07T20:40
 updated: 2026-06-11T05:20
 publish: true
 ---
+
 # Objectives
 **O1)** - build community, joy and art in Portugal, a country that has been powerfully welcoming and inspiring to us
 **O2)** - tell a story that allows the viewer to escape whatever game they are playing, or at least decouple themselves from its terms, and instead create their own.

@@ -1,9 +1,8 @@
 ---
 created: 2026-06-07T20:40
-updated: 2026-06-11T05:20
+updated: 2026-06-11T19:40
 publish: true
 ---
-
 # Objectives
 **O1)** - build community, joy and art in Portugal, a country that has been powerfully welcoming and inspiring to us
 **O2)** - tell a story that allows the viewer to escape whatever game they are playing, or at least decouple themselves from its terms, and instead create their own.
@@ -11,7 +10,6 @@ publish: true
 "The Immortal Game" - Especially if we model the game after the Immortal Game
 "The Game of Love"
 "Praiareinas" - If it is a combination of chess and surfing this would be really cool! Very hard to pronounce but also a very cool word 😂
-
 # Bilingualism
 Another stretch objective is to make this film bilingual. You will see elements in Portuguese throughout the script to reflect this. The ability to make this happen depends on the wealth of our Portuguese casting and crewing.
 # Possible Cast, Crew, Partners Pool
@@ -536,7 +534,7 @@ Rafa
 Telling people's stories?
 
 Juli
-It's what I always wanted to do. When I was little, I was ran a newspaper. And youtube was coming out, so I put it on youtube. It was really popular in my hometown for a little bit, but then it got political, and I couldn't handle it. I stopped. I studied computer science because it's less controversial. But I always missed it. Telling people's stories. I'd like to tell yours, if you'd let me.
+It's what I always wanted to do. When I was little, I ran a newspaper. And youtube was coming out, so I put it on youtube. It was really popular in my hometown for a little bit, but then it got political, and I couldn't handle it. I stopped. I studied computer science because it's less controversial. But I always missed it. Telling people's stories. I'd like to tell yours, if you'd let me.
 
 Rafa
 Ha. What story?
@@ -638,7 +636,7 @@ Excellent for a montage
 Good for disillusionment moment
 
 **Song that curly headed pianist played at Fado bar**
-I think this song was about wonder somehow, about escape into the wonder of the mundane.
+[I think this song was about wonder somehow, about escape into the wonder of the mundane.](https://www.youtube.com/watch?v=QRaucSL81E4)A spooky song.
 
 ## Inspirations
 1) War Games: This is a very strange, wonderful yet dark book that reminds of this in two ways - one in the way that life is actually just a fever dream about some sort of game, not the other way around. And the second is the strange interactions between people from different countries who are on vacation.
